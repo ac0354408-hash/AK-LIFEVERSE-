@@ -1,498 +1,778 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-     <link rel="icon" type="image/png" href="ak life verse.png">
-     <link rel="icon" href="ak life verse.png">
-<meta property="og:title" content="AK LIFE VERSE | 24x7 Ambulance & Funeral Service">
-<meta property="og:description" content="24x7 Ambulance & Funeral Service in Delhi NCR.">
-<meta property="og:image" content="https://ac0354408-hash.github.io/AK-LIFE VERSE-/" "ak life verse.png">
-<meta property="og:type" content="website">
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>AK LIFE VERSE | 24×7 Ambulance & Funeral Service</title>
-<meta property="og:site_name" content="AK LIFE VERSE">
-<title>AK LIFE VERSE | 24×7 Ambulance & Funeral Service</title>
+<title>AK LIFE VERSE | 24x7 Ambulance Service</title>
+<meta name="description" content="AK LIFE VERSE provides 24x7 ICU Ambulance, Patient Transport, Dead Body Ambulance and Funeral Services across India.">
 
-<meta name="description" content="24x7 ICU Ambulance, Dead Body Ambulance & Funeral Services Across India">
+<link rel="icon" type="image/png" href="ak life verse.png">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Poppins,sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-background:#071326;
-color:#fff;
-overflow-x:hidden;
+html {
+    scroll-behavior: smooth;
 }
 
-header{
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #071323;
+    color: #fff;
+    overflow-x: hidden;
+}
 
-position:fixed;
-top:0;
-left:0;
-width:100%;
-padding:15px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-background:rgba(0,0,0,.45);
-backdrop-filter:blur(5px);
-z-index:900;
+:root {
+    --blue: #00d4ff;
+    --dark: #071323;
+    --card: #10233b;
+    --white: #ffffff;
+    --muted: #b5c4d6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(5, 17, 32, .96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0,212,255,.2);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--blue);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    color: white;
+    border: 1px solid #34506b;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 22px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    padding: 100px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+    linear-gradient(rgba(3,13,27,.75),rgba(3,13,27,.88)),
+    url("hero.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero p {
+    color: #d0dce9;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg,#00d4ff,#008acb);
+    color: #001522;
+    padding: 14px 30px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    transition: .3s;
+    margin-top: 25px;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,212,255,.3);
+}
+
+/* COMMON SECTIONS */
+
+section {
+    padding: 75px 6%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: clamp(27px,4vw,40px);
+    margin-bottom: 12px;
+}
+
+.section-title h2 span {
+    color: var(--blue);
+}
+
+.section-title p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SERVICES */
+
+.services {
+    background: #091a30;
+}
+
+.service-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.card {
+    background: linear-gradient(145deg,#132b46,#0b1b30);
+    padding: 28px 22px;
+    border: 1px solid rgba(0,212,255,.16);
+    border-radius: 18px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: var(--blue);
+    box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+    color: var(--blue);
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.service-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 13px;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: var(--dark);
+}
+
+.gallery-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 18px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 16px;
+    background: var(--card);
+    border: 1px solid #203b57;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-item h3 {
+    padding: 15px;
+    font-size: 15px;
+    color: var(--blue);
+}
+
+/* SERVICE AREA */
+
+.areas {
+    background: #091a30;
+}
+
+.area-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.area-box {
+    background: var(--card);
+    padding: 22px;
+    border-radius: 14px;
+    border-left: 3px solid var(--blue);
+}
+
+.area-box h3 {
+    color: var(--blue);
+    margin-bottom: 10px;
+}
+
+.area-box p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--dark);
+}
+
+.contact-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.contact-box {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 28px;
+    border: 1px solid #203b57;
+}
+
+.contact-box h3 {
+    color: var(--blue);
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* BOOKING */
+
+.booking {
+    background: linear-gradient(135deg,#0b2340,#071323);
+}
+
+.booking-form {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    background: #112943;
+    border: 1px solid rgba(0,212,255,.25);
+}
+
+.booking-form input,
+.booking-form textarea,
+.booking-form select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    background: #07182b;
+    border: 1px solid #34506b;
+    color: white;
+    font-family: inherit;
+    outline: none;
+    font-size: 14px;
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus,
+.booking-form select:focus {
+    border-color: var(--blue);
+}
+
+.booking-form textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+.booking-form select option {
+    background: #07182b;
+}
+
+.booking-form .btn {
+    width: 100%;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #030c17;
+    padding: 40px 6%;
+    text-align: center;
+    border-top: 1px solid #18324c;
+}
+
+footer h2 {
+    color: var(--blue);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #25d366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    z-index: 9999;
+    box-shadow: 0 5px 25px rgba(37,211,102,.35);
+    animation: pulse 1.7s infinite;
+}
+
+@keyframes pulse {
+    0% {box-shadow: 0 0 0 0 rgba(37,211,102,.6);}
+    70% {box-shadow: 0 0 0 17px rgba(37,211,102,0);}
+    100% {box-shadow: 0 0 0 0 rgba(37,211,102,0);}
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:850px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #071323;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+        border-bottom: 1px solid #23415e;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .area-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
 
 }
 
-.logo{
+@media(max-width:550px) {
 
-font-size:50px;
-font-weight:500;
-color:#00d4ff;
-letter-spacing:5px;
+    .navbar {
+        padding: 10px 4%;
+    }
 
-}
+    .logo {
+        font-size: 17px;
+        letter-spacing: .5px;
+        gap: 7px;
+    }
 
-nav a{
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
 
-color:#fff;
-text-decoration:none;
-margin-left:30px;
-font-size:18px;
-transition:.4s;
+    .hero {
+        min-height: 570px;
+        padding: 75px 5%;
+    }
 
-}
+    .hero p {
+        font-size: 14px;
+    }
 
-nav a:hover{
+    section {
+        padding: 55px 5%;
+    }
 
-color:#00d4ff;
+    .service-grid,
+    .gallery-grid,
+    .area-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
 
-}
+    .gallery-item img {
+        height: 240px;
+    }
 
-.hero{
+    .booking-form {
+        padding: 20px;
+    }
 
-height:120vh;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-text-align:center;
-
-background:
-linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
-url(hero.jpg);
-
-background-size:cover;
-
-background-position:center;
-
-}
-
-.hero h1{
-
-font-size:65px;
-
-margin-bottom:20px;
-
-}
-
-.hero span{
-
-color:#00d4ff;
+    .whatsapp {
+        width: 55px;
+        height: 55px;
+        right: 15px;
+        bottom: 15px;
+    }
 
 }
-
-.hero p{
-
-font-size:22px;
-
-max-width:850px;
-
-margin:auto;
-
-line-height:40px;
-
-}
-
-.btn{
-
-display:inline-block;
-
-margin-top:35px;
-
-padding:18px 45px;
-
-background:#00d4ff;
-
-color:#fff;
-
-text-decoration:none;
-
-border-radius:40px;
-
-font-size:30px;
-
-transition:.4s;
-
-}
-
-.btn:hover{
-
-background:#0098c7;
-
-transform:scale(1.05);
-
-}
-
 </style>
-
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+<div class="navbar">
 
-<div class="logo">
+<a href="#home" class="logo">
+<img src="ak life verse.png" alt="AK LIFE VERSE">
+<span>AK LIFE VERSE</span>
+</a>
 
-🕊️AK LIFE VERSE
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
 
-</div>
-
-<nav>
-
-<a href="click">Home</a>
-
-<a href="click">Services</a>
-
-<a href="click">Gallery</a>
-
-<a href="click">About</a>
-
-<a href="click">Contact</a>
-
+<nav id="navigation">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#services" onclick="closeMenu()">Services</a>
+<a href="#gallery" onclick="closeMenu()">Gallery</a>
+<a href="#areas" onclick="closeMenu()">Service Areas</a>
+<a href="#contact" onclick="closeMenu()">Contact</a>
+<a href="#booking" onclick="closeMenu()">Book Now</a>
 </nav>
 
+</div>
 </header>
 
-<section class="hero">
+<!-- HERO -->
 
-<div>
+<section class="hero" id="home">
+<div class="hero-content">
+
+<div class="tag">✦ AVAILABLE 24 HOURS • 7 DAYS</div>
 
 <h1>
-
-24×7 <span>Emergency Ambulance</span>
-
+24×7 Emergency
+<span>Ambulance Service</span>
 </h1>
 
 <p>
-
-Fast • Safe • Professional Ambulance & Funeral Services Available Across India.
-
+Fast • Safe • Professional Ambulance & Funeral Services.
+Reliable patient transportation and emergency support across India.
 </p>
 
-<a href="tel:8395892823" class="btn">
+<a href="tel:8395892823" class="btn">☎ CALL NOW</a>
 
-📞 Call Now
-
-</a>
+<a href="#booking" class="btn">BOOK AMBULANCE</a>
 
 </div>
-
 </section>
-<h2> Rajasthan</h2>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<div class="section-title">
+<h2>Our <span>Services</span></h2>
+<p>Choose your required ambulance service and contact us directly on WhatsApp.</p>
+</div>
+
+<div class="service-grid">
+
+<div class="card">
+<div class="card-icon">🚑</div>
+<h3>Emergency Ambulance</h3>
+<p>24×7 emergency ambulance booking and patient transportation.</p>
+<a href="#" class="service-link" onclick="serviceWhatsApp('Emergency Ambulance');return false;">BOOK ON WHATSAPP →</a>
+</div>
+
+<div class="card">
+<div class="card-icon">🏥</div>
+<h3>ICU Ambulance</h3>
+<p>ICU ambulance service for critical patient transportation.</p>
+<a href="#" class="service-link" onclick="serviceWhatsApp('ICU Ambulance');return false;">BOOK ON WHATSAPP →</a>
+</div>
+
+<div class="card">
+<div class="card-icon">🛏️</div>
+<h3>Patient Transfer</h3>
+<p>Safe patient transfer from home to hospital and hospital to home.</p>
+<a href="#" class="service-link" onclick="serviceWhatsApp('Patient Transfer');return false;">BOOK ON WHATSAPP →</a>
+</div>
+
+<div class="card">
+<div class="card-icon">🚐</div>
+<h3>Dead Body Ambulance</h3>
+<p>Respectful and reliable dead body transportation services.</p>
+<a href="#" class="service-link" onclick="serviceWhatsApp('Dead Body Ambulance');return false;">BOOK ON WHATSAPP →</a>
+</div>
+
+<div class="card">
+<div class="card-icon">🕊️</div>
+<h3>Funeral Services</h3>
+<p>Funeral transportation and arrangement assistance.</p>
+<a href="#" class="service-link" onclick="serviceWhatsApp('Funeral Services');return false;">BOOK ON WHATSAPP →</a>
+</div>
+
+<div class="card">
+<div class="card-icon">🛣️</div>
+<h3>Long Distance Ambulance</h3>
+<p>Patient transportation across cities and states in India.</p>
+<a href="#" class="service-link" onclick="serviceWhatsApp('Long Distance Ambulance');return false;">BOOK ON WHATSAPP →</a>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+<div class="section-title">
+<h2>Our <span>Ambulance Gallery</span></h2>
+<p>Our ambulance and patient transportation services.</p>
+</div>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img src="OIP.webp" alt="Emergency Ambulance">
+<h3>Emergency Ambulance</h3>
+</div>
+
+<div class="gallery-item">
+<img src="ayush.jpg" alt="Patient Transfer">
+<h3>Patient Transfer</h3>
+</div>
+
+<div class="gallery-item">
+<img src="ambulance2.jpg" alt="Funeral Service">
+<h3>Funeral Service</h3>
+</div>
+
+<div class="gallery-item">
+<img src="strecher.webp" alt="Body Ambulance">
+<h3>Body Ambulance</h3>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICE AREAS -->
+
+<section class="areas" id="areas">
+
+<div class="section-title">
+<h2>Our <span>Service Areas</span></h2>
+<p>Ambulance and transportation services across India.</p>
+</div>
+
+<div class="area-grid">
+
+<div class="area-box">
+<h3>Delhi NCR</h3>
+<p>Delhi, Noida, Greater Noida, Ghaziabad, Gurugram, Faridabad</p>
+</div>
+
+<div class="area-box">
+<h3>Rajasthan</h3>
 <p>Jaipur, Jodhpur, Kota, Udaipur, Ajmer</p>
 </div>
 
-<div class="card">
-<h2> Gujarat</h2>
+<div class="area-box">
+<h3>Gujarat</h3>
 <p>Ahmedabad, Surat, Vadodara, Rajkot</p>
 </div>
 
-<div class="card">
-<h2> Maharashtra</h2>
+<div class="area-box">
+<h3>Maharashtra</h3>
 <p>Mumbai, Pune, Nagpur, Nashik, Thane</p>
 </div>
 
-<div class="card">
-<h2> South India</h2>
-<p>Chennai, Bengaluru, Hyderabad, Kochi, Thiruvananthapuram, Vijayawada</p>
+<div class="area-box">
+<h3>South India</h3>
+<p>Chennai, Bengaluru, Hyderabad, Kochi, Vijayawada</p>
 </div>
 
-<div class="card">
-<h2> North India</h2>
+<div class="area-box">
+<h3>North India</h3>
 <p>Punjab, Haryana, Himachal Pradesh, Uttarakhand, Jammu & Kashmir</p>
 </div>
 
-<div class="card">
-<h2> 24×7 Booking</h2>
-<p>Hospital Transfer • ICU Ambulance • Dead Body Transport • Funeral Service • Long Distance Ambulance Across India</p>
 </div>
-
-</div>
-
-</section>
-<!-- WhatsApp flowting Button -->
-<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20LINE,%20I%20need%20an%20ambulance."
-class="whatsapp-btn"
-target="_blank">
-
-<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" fill="white" viewBox="0 0 24 24">
-<path d="M20.52 3.48A11.78 11.78 0 0012.04 0C5.52 0 .24 5.28.24 11.8c0 2.08.54 4.1 1.58 5.9L0 24l6.5-1.7a11.8 11.8 0 005.54 1.4h.01c6.52 0 11.8-5.28 11.8-11.8 0-3.15-1.23-6.1-3.33-8.42zM12.05 21.3a9.4 9.4 0 01-4.8-1.32l-.34-.2-3.86 1.02 1.03-3.76-.22-.38a9.42 9.42 0 01-1.45-5.06c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.88.98 6.66 2.77a9.36 9.36 0 012.76 6.66c0 5.21-4.24 9.45-9.43 9.45zm5.17-7.08c-.28-.14-1.66-.82-1.92-.91-.26-.1-.45-.14-.64.14-.19.28-.73.91-.89 1.1-.16.19-.33.21-.61.07-.28-.14-1.18-.44-2.25-1.4-.83-.74-1.39-1.66-1.55-1.94-.16-.28-.02-.43.12-.57.12-.12.28-.33.42-.49.14-.16.19-.28.28-.47.09-.19.05-.35-.02-.49-.07-.14-.64-1.54-.88-2.11-.23-.56-.47-.48-.64-.49h-.55c-.19 0-.49.07-.75.35-.26.28-.98.96-.98 2.34s1 2.72 1.14 2.91c.14.19 1.96 3 4.75 4.2.66.29 1.18.46 1.58.59.66.21 1.26.18 1.74.11.53-.08 1.66-.68 1.9-1.34.23-.66.23-1.22.16-1.34-.07-.12-.26-.19-.54-.33z"/>
-</svg>
-
-</a>
-
-<style>
-
-.whatsapp-btn{
-
-position:fixed;
-
-left:25px;
-
-bottom:25px;
-
-width:70px;
-
-height:70px;
-
-background:#25D366;
-
-border-radius:50%;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-box-shadow:0 10px 25px rgba(0,0,0,.4);
-
-z-index:9999;
-
-transition:.3s;
-
-animation:whats 1.5s infinite;
-
-}
-
-.whatsapp-btn:hover{
-
-transform:scale(1.15);
-
-}
-
-@keyframes whats{
-
-0%{box-shadow:0 0 0 0 rgba(37,211,102,.7);}
-
-70%{box-shadow:0 0 0 20px rgba(37,211,102,0);}
-
-100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
-
-}
-
-</style>
-<section class="gallery">
-
-<h2 class="title">Our Ambulance Gallery</h2>
-
-<div class="gallery-box">
-
-<div class="img-card">
-<img src="OIP.webp" alt="emergency ambulance">
-<div class="overlay">
-<h3>emergency ambulance</h3>
-<p>24×7 Emergency Service</p>
-</div>
-</div>
-
-<div class="img-card">
-<img src="ayush.jpg" alt="Patient Transport">
-<div class="overlay">
-<h3>Patient Transfer</h3>
-<p>Safe & Fast Service</p>
-</div>
-</div>
-
-<div class="img-card">
-<img src="ambulance2.jpg" alt="Funeral Service">
-<div class="overlay">
-<h3>Funeral Service</h3>
-<p>Complete Arrangement</p>
-</div>
-</div>
-
-<div class="img-card">
-<img src="strecher.webp" alt=" Body Ambulance">
-<div class="overlay">
-<h3>body Ambulance</h3>
-<p>Available Across India</p>
-</div>
-</div>
-
-</div>
-
 </section>
 
-<style>
+<!-- CONTACT -->
 
-.gallery{
-padding:80px 8%;
-background:#081a35;
-}
+<section class="contact" id="contact">
 
-.gallery-box{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
-}
-
-.img-card{
-position:relative;
-overflow:hidden;
-border-radius:18px;
-box-shadow:0 15px 30px rgba(0,0,0,.4);
-}
-
-.img-card img{
-width:100%;
-height:280px;
-object-fit:cover;
-transition:.5s;
-display:block;
-}
-
-.img-card:hover img{
-transform:scale(1.12);
-}
-
-.overlay{
-position:absolute;
-left:0;
-bottom:-100%;
-width:100%;
-padding:20px;
-background:linear-gradient(transparent,rgba(0,0,0,.9));
-color:#fff;
-transition:.5s;
-}
-
-.img-card:hover .overlay{
-bottom:0;
-}
-
-.overlay h3{
-font-size:24px;
-margin-bottom:8px;
-}
-
-.overlay p{
-font-size:15px;
-}
-
-</style>
-<section id="contact">
-
-<h1 class="title">Contact Us</h1>
-
-<div class="services">
-
-<div class="card">
-
-<h2>📞 Call Us</h2>
-
-<p>8395892823</p>
-
-<p>24×7 Emergency Ambulance</p>
-
-<a href="tel:8395892823" class="btn">Call Now</a>
-
+<div class="section-title">
+<h2>Contact <span>Us</span></h2>
+<p>We are available for your ambulance booking enquiries.</p>
 </div>
 
-<div class="card">
+<div class="contact-grid">
 
-<h2>💬 WhatsApp</h2>
-
-<p>Book Ambulance Instantly</p>
-
-<a href="https://wa.me/918395892823" class="btn">WhatsApp</a>
-
+<div class="contact-box">
+<h3>📞 Call Us</h3>
+<p>Phone: 8395892823</p>
+<p>24×7 Ambulance Enquiry</p>
+<a href="tel:8395892823" class="btn">CALL NOW</a>
 </div>
 
-<div class="card">
-
-<h2>📍 Service Area</h2>
-
-<p>Delhi</p>
-
-<p>Noida</p>
-
-<p>Greater Noida</p>
-
-<p>Ghaziabad</p>
-
-<p>Gurugram</p>
-
+<div class="contact-box">
+<h3>💬 WhatsApp Booking</h3>
+<p>Send your ambulance booking enquiry directly to us.</p>
+<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20an%20ambulance."
+target="_blank" class="btn">WHATSAPP NOW</a>
 </div>
 
 </div>
-
 </section>
 
-<section>
+<!-- BOOKING FORM -->
 
-<h1 class="title">Book Ambulance</h1>
+<section class="booking" id="booking">
 
-<form>
+<div class="section-title">
+<h2>Book Your <span>Ambulance</span></h2>
+<p>Fill in your details. Your booking message will open in WhatsApp.</p>
+</div>
 
-<input type="text" placeholder="Your Name" required>
+<form class="booking-form" id="bookingForm">
 
-<input type="tel" placeholder="Mobile Number" required>
+<input type="text" id="customerName" placeholder="Your Full Name" required>
 
-<input type="text" placeholder="Pickup Location" required>
+<input type="tel" id="customerPhone" placeholder="Your Mobile Number" pattern="[0-9]{10}" maxlength="10" required>
 
-<textarea placeholder="Message"></textarea>
-
-<br><br>
-
-<button class="btn">Submit</button>
-
-</form>
-
-</section>
-
-<footer>
-
-<h2>AK LIFE VERSE</h2>
-
-<p>24×7 Ambulance & Funeral Service</p>
-
-<p>Phone : 8395892823</p>
-
-<p>Delhi NCR</p>
-
-<br>
-
-<p>© 2026 AK LIFE VERSE. All Rights Reserved.</p>
-
-</footer>
-
-<a href="tel:8395892823" class="call">📞</a>
-
-<a href="https://wa.me/918395892823"
-style="position:fixed;left:25px;bottom:25px;background:#25D366;color:#fff;width:65px;height:65px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:30px;text-decoration:none;">💬</a>
-
-</body>
-</html>
+<input type="text" id
