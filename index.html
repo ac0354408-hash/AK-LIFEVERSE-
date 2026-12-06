@@ -749,51 +749,33 @@ Reliable patient transportation and emergency support across India.
 <a href="tel:8395892823" class="btn">CALL NOW</a>
 </div>
 
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
 
-<section class="booking-services" id="booking-services">
+    const name = document.getElementById("customerName").value.trim();
+    const phone = document.getElementById("customerPhone").value.trim();
+    const service = document.getElementById("serviceType").value;
+    const pickup = document.getElementById("pickupLocation").value;
+    const destination = document.getElementById("destination").value.trim();
+    const details = document.getElementById("bookingDetails").value.trim();
 
-<div class="booking-heading">
-    <h2>Our Booking <span>Services</span></h2>
-    <p>Choose your required service and send your enquiry directly through WhatsApp.</p>
-</div>
+    const message =
+`Hello AK LIFE VERSE!
 
-<div class="booking-grid">
+New Booking Request
 
-<div class="booking-card">
-    <h3>🚑 Ambulance Booking</h3>
-    <p>Book an ambulance for emergency or urgent patient transportation.</p>
-    <a class="request-btn" href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20an%20ambulance.%20Please%20share%20availability." target="_blank">WhatsApp Request</a>
-</div>
+Name: ${name}
+Mobile: ${phone}
+Service: ${service}
+Pickup Location: ${pickup}
+Destination: ${destination}
+Additional Details: ${details}
 
-<div class="booking-card">
-    <h3>🛏️ Stretcher Support</h3>
-    <p>Request stretcher and patient assistance for safe transportation.</p>
-    <a class="request-btn" href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20stretcher%20support.%20Please%20contact%20me." target="_blank">WhatsApp Request</a>
-</div>
+Please contact me as soon as possible.`;
 
-<div class="booking-card">
-    <h3>❄️ Mortuary Freezer Box</h3>
-    <p>Enquire about mortuary freezer box availability and requirements.</p>
-    <a class="request-btn" href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20a%20mortuary%20freezer%20box.%20Please%20share%20details." target="_blank">WhatsApp Request</a>
-</div>
+    const whatsappURL = "https://wa.me/918395892823?text=" + encodeURIComponent(message);
 
-<div class="booking-card">
-    <h3>🏥 ICU Ambulance</h3>
-    <p>Enquire about ICU ambulance facilities for critical patient transfer.</p>
-    <a class="request-btn" href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20an%20ICU%20ambulance.%20Please%20contact%20me." target="_blank">WhatsApp Request</a>
-</div>
+    window.open(whatsappURL, "_blank");
+});
 
-<div class="booking-card">
-    <h3>🕊️ Dead Body Ambulance</h3>
-    <p>Request respectful dead body transportation services.</p>
-    <a class="request-btn" href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20a%20dead%20body%20ambulance.%20Please%20share%20details." target="_blank">WhatsApp Request</a>
-</div>
 
-<div class="booking-card">
-    <h3>🚐 Long Distance Transport</h3>
-    <p>Enquire about ambulance transportation between cities and states.</p>
-    <a class="request-btn" href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20long%20distance%20ambulance%20transport." target="_blank">WhatsApp Request</a>
-</div>
-
-</div>
-</section>
