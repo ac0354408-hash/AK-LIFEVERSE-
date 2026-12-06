@@ -355,427 +355,105 @@ section {
     margin: 10px 0;
 }
 
-/* BOOKING */
 
-.booking {
-    background: linear-gradient(135deg,#0b2340,#071323);
+<!-- WHATSAPP BOOKING FORM -->
+<div class="booking-box">
+  <h2>Book Ambulance Now</h2>
+
+  <form id="bookingForm">
+
+    <input type="text" id="customerName"
+      placeholder="Your Name" required>
+
+    <input type="tel" id="customerPhone"
+      placeholder="Mobile Number" required>
+
+    <select id="serviceType" required>
+      <option value="">Select Service</option>
+      <option>Ambulance Service</option>
+      <option>Dead Body Ambulance</option>
+      <option>Funeral Service</option>
+    </select>
+
+    <input type="text" id="pickupLocation"
+      placeholder="Pickup Location" required>
+
+    <input type="text" id="destination"
+      placeholder="Drop Location" required>
+
+    <textarea id="bookingDetails"
+      placeholder="Additional Details"></textarea>
+
+    <button type="submit">BOOK NOW ON WHATSAPP</button>
+
+  </form>
+</div>
+
+<style>
+.booking-box {
+  max-width: 550px;
+  margin: auto;
+  padding: 25px;
+  background: #142641;
+  border-radius: 18px;
+  color: white;
 }
 
-.booking-form {
-    max-width: 650px;
-    margin: auto;
-    padding: 30px;
-    border-radius: 20px;
-    background: #112943;
-    border: 1px solid rgba(0,212,255,.25);
+.booking-box input,
+.booking-box select,
+.booking-box textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  margin: 9px 0;
+  border-radius: 9px;
+  border: 1px solid #344966;
+  background: #0b192d;
+  color: white;
+  font-size: 15px;
 }
 
-.booking-form input,
-.booking-form textarea,
-.booking-form select {
-    width: 100%;
-    padding: 15px;
-    margin-bottom: 15px;
-    border-radius: 10px;
-    background: #07182b;
-    border: 1px solid #34506b;
-    color: white;
-    font-family: inherit;
-    outline: none;
-    font-size: 14px;
-}
-
-.booking-form input:focus,
-.booking-form textarea:focus,
-.booking-form select:focus {
-    border-color: var(--blue);
-}
-
-.booking-form textarea {
-    height: 110px;
-    resize: vertical;
-}
-
-.booking-form select option {
-    background: #07182b;
-}
-
-.booking-form .btn {
-    width: 100%;
-    margin-top: 5px;
-    font-size: 16px;
-}
-
-/* FOOTER */
-
-footer {
-    background: #030c17;
-    padding: 40px 6%;
-    text-align: center;
-    border-top: 1px solid #18324c;
-}
-
-footer h2 {
-    color: var(--blue);
-    font-size: 25px;
-    margin-bottom: 12px;
-}
-
-footer p {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 2;
-}
-
-/* WHATSAPP */
-
-.whatsapp {
-    position: fixed;
-    right: 20px;
-    bottom: 22px;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    background: #25d366;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 30px;
-    z-index: 9999;
-    box-shadow: 0 5px 25px rgba(37,211,102,.35);
-    animation: pulse 1.7s infinite;
-}
-
-@keyframes pulse {
-    0% {box-shadow: 0 0 0 0 rgba(37,211,102,.6);}
-    70% {box-shadow: 0 0 0 17px rgba(37,211,102,0);}
-    100% {box-shadow: 0 0 0 0 rgba(37,211,102,0);}
-}
-
-/* MOBILE RESPONSIVE */
-
-@media(max-width:850px) {
-
-    .menu-btn {
-        display: block;
-    }
-
-    nav {
-        display: none;
-        position: absolute;
-        top: 72px;
-        left: 0;
-        width: 100%;
-        background: #071323;
-        padding: 20px;
-        flex-direction: column;
-        gap: 20px;
-        border-bottom: 1px solid #23415e;
-    }
-
-    nav.active {
-        display: flex;
-    }
-
-    .service-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-
-    .gallery-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-
-    .area-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-
-}
-
-@media(max-width:550px) {
-
-    .navbar {
-        padding: 10px 4%;
-    }
-
-    .logo {
-        font-size: 17px;
-        letter-spacing: .5px;
-        gap: 7px;
-    }
-
-    .logo img {
-        width: 40px;
-        height: 40px;
-    }
-
-    .hero {
-        min-height: 570px;
-        padding: 75px 5%;
-    }
-
-    .hero p {
-        font-size: 14px;
-    }
-
-    section {
-        padding: 55px 5%;
-    }
-
-    .service-grid,
-    .gallery-grid,
-    .area-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .gallery-item img {
-        height: 240px;
-    }
-
-    .booking-form {
-        padding: 20px;
-    }
-
-    .whatsapp {
-        width: 55px;
-        height: 55px;
-        right: 15px;
-        bottom: 15px;
-    }
-
+.booking-box button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 30px;
+  background: #08b9e8;
+  color: #061629;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
 }
 </style>
-</head>
 
-<body>
-
-<!-- HEADER -->
-
-<header>
-<div class="navbar">
-
-<a href="#home" class="logo">
-<img src="ak life verse.png" alt="AK LIFE VERSE">
-<span>AK LIFE VERSE</span>
-</a>
-
-<button class="menu-btn" onclick="toggleMenu()">☰</button>
-
-<nav id="navigation">
-<a href="#home" onclick="closeMenu()">Home</a>
-<a href="#services" onclick="closeMenu()">Services</a>
-<a href="#gallery" onclick="closeMenu()">Gallery</a>
-<a href="#areas" onclick="closeMenu()">Service Areas</a>
-<a href="#contact" onclick="closeMenu()">Contact</a>
-<a href="#booking" onclick="closeMenu()">Book Now</a>
-</nav>
-
-</div>
-</header>
-
-<!-- HERO -->
-
-<section class="hero" id="home">
-<div class="hero-content">
-
-<div class="tag">✦ AVAILABLE 24 HOURS • 7 DAYS</div>
-
-<h1>
-24×7 Emergency
-<span>Ambulance Service</span>
-</h1>
-
-<p>
-Fast • Safe • Professional Ambulance & Funeral Services.
-Reliable patient transportation and emergency support across India.
-</p>
-
-<a href="tel:8395892823" class="btn">☎ CALL NOW</a>
-
-<a href="#booking" class="btn">BOOK AMBULANCE</a>
-
-<!-- SERVICES -->
-<section class="services" id="services">
-
-<div class="section-title">
-<h2>Our <span>Services</span></h2>
-<p>Choose your required ambulance service and contact us directly on WhatsApp.</p>
-</div>
-
-<div class="service-grid">
-
-<div class="card">
-<div class="card-icon">🚑</div>
-<h3>Emergency Ambulance</h3>
-<p>24×7 emergency ambulance booking and patient transportation.</p>
-<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20want%20to%20book%20Emergency%20Ambulance." class="service-link" target="_blank" rel="noopener noreferrer">BOOK ON WHATSAPP →</a>
-</div>
-
-<div class="card">
-<div class="card-icon">🏥</div>
-<h3>ICU Ambulance</h3>
-<p>ICU ambulance service for critical patient transportation.</p>
-<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20want%20to%20book%20ICU%20Ambulance." class="service-link" target="_blank" rel="noopener noreferrer">BOOK ON WHATSAPP →</a>
-</div>
-
-<div class="card">
-<div class="card-icon">🛏️</div>
-<h3>Patient Transfer</h3>
-<p>Safe patient transfer from home to hospital and hospital to home.</p>
-<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20want%20Patient%20Transfer." class="service-link" target="_blank" rel="noopener noreferrer">BOOK ON WHATSAPP →</a>
-</div>
-
-<div class="card">
-<div class="card-icon">🚐</div>
-<h3>Dead Body Ambulance</h3>
-<p>Respectful and reliable dead body transportation services.</p>
-<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20Dead%20Body%20Ambulance." class="service-link" target="_blank" rel="noopener noreferrer">BOOK ON WHATSAPP →</a>
-</div>
-
-<div class="card">
-<div class="card-icon">🕊️</div>
-<h3>Funeral Services</h3>
-<p>Funeral transportation and arrangement assistance.</p>
-<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20Funeral%20Services." class="service-link" target="_blank" rel="noopener noreferrer">BOOK ON WHATSAPP →</a>
-</div>
-
-<div class="card">
-<div class="card-icon">🛣️</div>
-<h3>Long Distance Ambulance</h3>
-<p>Patient transportation across cities and states in India.</p>
-<a href="https://wa.me/918395892823?text=Hello%20AK%20LIFE%20VERSE%2C%20I%20need%20Long%20Distance%20Ambulance." class="service-link" target="_blank" rel="noopener noreferrer">BOOK ON WHATSAPP →</a>
-</div>
-
-</div>
-</section>
-
-
-</div>
-</section>
-
-<!-- GALLERY -->
-
-<section class="gallery" id="gallery">
-
-<div class="section-title">
-<h2>Our <span>Ambulance Gallery</span></h2>
-<p>Our ambulance and patient transportation services.</p>
-</div>
-
-<div class="gallery-grid">
-
-<div class="gallery-item">
-<img src="OIP.webp" alt="Emergency Ambulance">
-<h3>Emergency Ambulance</h3>
-</div>
-
-<div class="gallery-item">
-<img src="ayush.jpg" alt="Patient Transfer">
-<h3>Patient Transfer</h3>
-</div>
-
-<div class="gallery-item">
-<img src="ambulance2.jpg" alt="Funeral Service">
-<h3>Funeral Service</h3>
-</div>
-
-<div class="gallery-item">
-<img src="strecher.webp" alt="Body Ambulance">
-<h3>Body Ambulance</h3>
-</div>
-
-</div>
-</section>
-
-<!-- SERVICE AREAS -->
-
-<section class="areas" id="areas">
-
-<div class="section-title">
-<h2>Our <span>Service Areas</span></h2>
-<p>Ambulance and transportation services across India.</p>
-</div>
-
-<div class="area-grid">
-
-<div class="area-box">
-<h3>Delhi NCR</h3>
-<p>Delhi, Noida, Greater Noida, Ghaziabad, Gurugram, Faridabad</p>
-</div>
-
-<div class="area-box">
-<h3>Rajasthan</h3>
-<p>Jaipur, Jodhpur, Kota, Udaipur, Ajmer</p>
-</div>
-
-<div class="area-box">
-<h3>Gujarat</h3>
-<p>Ahmedabad, Surat, Vadodara, Rajkot</p>
-</div>
-
-<div class="area-box">
-<h3>Maharashtra</h3>
-<p>Mumbai, Pune, Nagpur, Nashik, Thane</p>
-</div>
-
-<div class="area-box">
-<h3>South India</h3>
-<p>Chennai, Bengaluru, Hyderabad, Kochi, Vijayawada</p>
-</div>
-
-<div class="area-box">
-<h3>North India</h3>
-<p>Punjab, Haryana, Himachal Pradesh, Uttarakhand, Jammu & Kashmir</p>
-</div>
-
-</div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-
-<div class="section-title">
-<h2>Contact <span>Us</span></h2>
-<p>We are available for your ambulance booking enquiries.</p>
-</div>
-
-<div class="contact-grid">
-
-<div class="contact-box">
-<h3>📞 Call Us</h3>
-<p>Phone: 8395892823</p>
-<p>24×7 Ambulance Enquiry</p>
-<a href="tel:8395892823" class="btn">CALL NOW</a>
-</div>
-
+<script>
 document.getElementById("bookingForm").addEventListener("submit", function(e) {
-    e.preventDefault();
+  e.preventDefault();
 
-    const name = document.getElementById("customerName").value.trim();
-    const phone = document.getElementById("customerPhone").value.trim();
-    const service = document.getElementById("serviceType").value;
-    const pickup = document.getElementById("pickupLocation").value;
-    const destination = document.getElementById("destination").value.trim();
-    const details = document.getElementById("bookingDetails").value.trim();
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const service = document.getElementById("serviceType").value;
+  const pickup = document.getElementById("pickupLocation").value.trim();
+  const destination = document.getElementById("destination").value.trim();
+  const details = document.getElementById("bookingDetails").value.trim();
 
-    const message =
-`Hello AK LIFE VERSE!
-
-New Booking Request
+  const message =
+`Hello AK LIFE VERSE! New Booking Request
 
 Name: ${name}
 Mobile: ${phone}
 Service: ${service}
 Pickup Location: ${pickup}
-Destination: ${destination}
+Drop Location: ${destination}
 Additional Details: ${details}
 
 Please contact me as soon as possible.`;
 
-    const whatsappURL = "https://wa.me/918395892823?text=" + encodeURIComponent(message);
+  const whatsappURL =
+    "https://wa.me/918395892823?text=" +
+    encodeURIComponent(message);
 
-    window.open(whatsappURL, "_blank");
+  window.open(whatsappURL, "_blank");
 });
-
-
+</script>
