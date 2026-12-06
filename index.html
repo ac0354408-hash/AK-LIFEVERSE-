@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,437 +6,275 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>AK LIFE VERSE | 24x7 Ambulance Service</title>
-<meta name="description" content="AK LIFE VERSE provides 24x7 ICU Ambulance, Patient Transport, Dead Body Ambulance and Funeral Services across India.">
+<meta name="description" content="AK LIFE VERSE provides 24x7 ambulance, patient transport, dead body ambulance and funeral services across India.">
 
 <link rel="icon" type="image/png" href="ak life verse.png">
-
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#071323;color:white;overflow-x:hidden}
+:root{--blue:#00d4ff;--dark:#071323;--card:#10233b;--muted:#b5c4d6}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+
+header{position:sticky;top:0;z-index:1000;background:rgba(5,17,32,.97);border-bottom:1px solid #16405a}
+.navbar{max-width:1250px;margin:auto;padding:12px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--blue);font-size:21px;font-weight:800}
+.logo img{width:48px;height:48px;object-fit:contain;border-radius:50%}
+nav{display:flex;align-items:center;gap:22px}
+nav a{font-size:13px;font-weight:500}
+nav a:hover{color:var(--blue)}
+.menu-btn{display:none;background:transparent;color:white;border:1px solid #34506b;padding:8px 12px;border-radius:8px;font-size:22px}
+
+.hero{min-height:620px;padding:100px 6%;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(rgba(3,13,27,.78),rgba(3,13,27,.9)),url("hero.jpg") center/cover no-repeat}
+.hero-content{max-width:900px}
+.tag{display:inline-block;color:var(--blue);border:1px solid var(--blue);border-radius:30px;padding:8px 18px;font-size:13px;margin-bottom:25px}
+.hero h1{font-size:clamp(35px,6vw,65px);line-height:1.2;font-weight:800;margin-bottom:20px}
+.hero h1 span,.section-title h2 span{color:var(--blue)}
+.hero p{color:#d0dce9;font-size:16px;line-height:1.9}
+.btn{display:inline-block;background:linear-gradient(135deg,#00d4ff,#008acb);color:#001522;padding:14px 30px;border-radius:50px;font-size:15px;font-weight:700;border:none;margin-top:25px;transition:.3s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 8px 25px #00d4ff44}
+
+section{padding:75px 6%;scroll-margin-top:75px}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:clamp(27px,4vw,40px);margin-bottom:12px}
+.section-title p{color:var(--muted);font-size:14px}
+
+.services,.areas{background:#091a30}
+.service-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:linear-gradient(145deg,#132b46,#0b1b30);padding:28px 22px;border:1px solid #00d4ff29;border-radius:18px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:var(--blue)}
+.card-icon{font-size:35px;margin-bottom:15px}
+.card h3{font-size:19px;margin-bottom:12px;color:var(--blue)}
+.card p{color:var(--muted);font-size:13px;line-height:1.8}
+.service-link{display:inline-block;margin-top:18px;color:var(--blue);font-weight:600;font-size:13px}
+
+.about-content{max-width:1000px;margin:auto;background:var(--card);padding:35px;border-radius:18px;border:1px solid #203b57}
+.about-content p{color:var(--muted);font-size:14px;line-height:2;margin-bottom:15px}
+
+.gallery-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gallery-item{overflow:hidden;border-radius:16px;background:var(--card);border:1px solid #203b57}
+.gallery-item img{width:100%;height:210px;object-fit:cover;display:block;transition:.5s}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-item h3{padding:15px;font-size:14px;color:var(--blue)}
+
+.area-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.area-box{background:var(--card);padding:22px;border-radius:14px;border-left:3px solid var(--blue)}
+.area-box h3{color:var(--blue);margin-bottom:10px}
+.area-box p{color:var(--muted);font-size:13px;line-height:1.9}
+
+.contact{background:var(--dark)}
+.contact-grid{max-width:1050px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-box{background:var(--card);border-radius:18px;padding:28px;border:1px solid #203b57}
+.contact-box h3{color:var(--blue);margin-bottom:15px}
+.contact-box p{color:var(--muted);font-size:14px;margin:12px 0;line-height:1.8}
+
+.booking{background:#091a30}
+.booking-box{max-width:600px;margin:auto;padding:30px;background:#10233b;border-radius:18px;border:1px solid #00d4ff55}
+.booking-box h2{text-align:center;color:var(--blue);margin-bottom:22px}
+.booking-box input,.booking-box select,.booking-box textarea{width:100%;padding:15px;margin:9px 0;border-radius:9px;border:1px solid #344966;background:#0b192d;color:white;font-size:15px;font-family:inherit}
+.booking-box input:focus,.booking-box select:focus,.booking-box textarea:focus{outline:1px solid var(--blue)}
+.booking-box textarea{min-height:100px;resize:vertical}
+.booking-box button{width:100%;padding:16px;margin-top:12px;border:none;border-radius:30px;background:#08c76b;color:white;font-size:16px;font-weight:bold}
+.booking-box button:hover{background:#06a95b}
+
+footer{text-align:center;padding:30px 15px;background:#030d19;color:var(--muted);font-size:13px}
+footer span{color:var(--blue)}
+
+@media(max-width:900px){
+.service-grid{grid-template-columns:repeat(2,1fr)}
+.gallery-grid{grid-template-columns:repeat(2,1fr)}
+.area-grid{grid-template-columns:repeat(2,1fr)}
 }
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #071323;
-    color: #fff;
-    overflow-x: hidden;
-}
-
-:root {
-    --blue: #00d4ff;
-    --dark: #071323;
-    --card: #10233b;
-    --white: #ffffff;
-    --muted: #b5c4d6;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-button {
-    font-family: inherit;
-    cursor: pointer;
-}
-
-/* HEADER */
-
-header {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(5, 17, 32, .96);
-    backdrop-filter: blur(15px);
-    border-bottom: 1px solid rgba(0,212,255,.2);
-}
-
-.navbar {
-    max-width: 1250px;
-    margin: auto;
-    padding: 12px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--blue);
-    font-size: 23px;
-    font-weight: 800;
-    letter-spacing: 1px;
-}
-
-.logo img {
-    width: 48px;
-    height: 48px;
-    object-fit: contain;
-    border-radius: 50%;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-}
-
-nav a {
-    font-size: 14px;
-    font-weight: 500;
-    transition: .3s;
-}
-
-nav a:hover {
-    color: var(--blue);
-}
-
-.menu-btn {
-    display: none;
-    background: transparent;
-    color: white;
-    border: 1px solid #34506b;
-    padding: 8px 12px;
-    border-radius: 8px;
-    font-size: 22px;
-}
-
-/* HERO */
-
-.hero {
-    min-height: 650px;
-    padding: 100px 6%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background:
-    linear-gradient(rgba(3,13,27,.75),rgba(3,13,27,.88)),
-    url("hero.jpg") center/cover no-repeat;
-}
-
-.hero-content {
-    max-width: 900px;
-}
-
-.tag {
-    display: inline-block;
-    color: var(--blue);
-    border: 1px solid var(--blue);
-    border-radius: 30px;
-    padding: 8px 18px;
-    font-size: 13px;
-    margin-bottom: 25px;
-}
-
-.hero h1 {
-    font-size: clamp(35px, 6vw, 65px);
-    line-height: 1.2;
-    font-weight: 800;
-    margin-bottom: 20px;
-}
-
-.hero h1 span {
-    color: var(--blue);
-}
-
-.hero p {
-    color: #d0dce9;
-    font-size: 17px;
-    line-height: 1.9;
-}
-
-.btn {
-    display: inline-block;
-    background: linear-gradient(135deg,#00d4ff,#008acb);
-    color: #001522;
-    padding: 14px 30px;
-    border-radius: 50px;
-    font-size: 15px;
-    font-weight: 700;
-    border: none;
-    transition: .3s;
-    margin-top: 25px;
-}
-
-.btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(0,212,255,.3);
-}
-
-/* COMMON SECTIONS */
-
-section {
-    padding: 75px 6%;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-.section-title h2 {
-    font-size: clamp(27px,4vw,40px);
-    margin-bottom: 12px;
-}
-
-.section-title h2 span {
-    color: var(--blue);
-}
-
-.section-title p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-/* SERVICES */
-
-.services {
-    background: #091a30;
-}
-
-.service-grid {
-    max-width: 1200px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 22px;
-}
-
-.card {
-    background: linear-gradient(145deg,#132b46,#0b1b30);
-    padding: 28px 22px;
-    border: 1px solid rgba(0,212,255,.16);
-    border-radius: 18px;
-    transition: .3s;
-}
-
-.card:hover {
-    transform: translateY(-7px);
-    border-color: var(--blue);
-    box-shadow: 0 12px 30px rgba(0,0,0,.25);
-}
-
-.card-icon {
-    font-size: 35px;
-    margin-bottom: 15px;
-}
-
-.card h3 {
-    font-size: 19px;
-    margin-bottom: 12px;
-    color: var(--blue);
-}
-
-.card p {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-.service-link {
-    display: inline-block;
-    margin-top: 18px;
-    color: var(--blue);
-    font-weight: 600;
-    font-size: 13px;
-}
-
-/* GALLERY */
-
-.gallery {
-    background: var(--dark);
-}
-
-.gallery-grid {
-    max-width: 1200px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 18px;
-}
-
-.gallery-item {
-    overflow: hidden;
-    border-radius: 16px;
-    background: var(--card);
-    border: 1px solid #203b57;
-}
-
-.gallery-item img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    display: block;
-    transition: .5s;
-}
-
-.gallery-item:hover img {
-    transform: scale(1.08);
-}
-
-.gallery-item h3 {
-    padding: 15px;
-    font-size: 15px;
-    color: var(--blue);
-}
-
-/* SERVICE AREA */
-
-.areas {
-    background: #091a30;
-}
-
-.area-grid {
-    max-width: 1100px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 18px;
-}
-
-.area-box {
-    background: var(--card);
-    padding: 22px;
-    border-radius: 14px;
-    border-left: 3px solid var(--blue);
-}
-
-.area-box h3 {
-    color: var(--blue);
-    margin-bottom: 10px;
-}
-
-.area-box p {
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 1.9;
-}
-
-/* CONTACT */
-
-.contact {
-    background: var(--dark);
-}
-
-.contact-grid {
-    max-width: 1050px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-}
-
-.contact-box {
-    background: var(--card);
-    border-radius: 18px;
-    padding: 28px;
-    border: 1px solid #203b57;
-}
-
-.contact-box h3 {
-    color: var(--blue);
-    margin-bottom: 15px;
+@media(max-width:650px){
+.navbar{padding:10px 4%}
+.logo{font-size:16px}
+.logo img{width:40px;height:40px}
+.menu-btn{display:block}
+nav{display:none;position:absolute;top:65px;left:0;width:100%;background:#071323;padding:20px;flex-direction:column;align-items:flex-start;gap:20px;border-bottom:1px solid #16405a}
+nav.active{display:flex}
+.hero{min-height:540px;padding:75px 5%}
+.hero p{font-size:14px}
+section{padding:55px 5%}
+.service-grid,.gallery-grid,.area-grid,.contact-grid{grid-template-columns:1fr}
+.gallery-item img{height:230px}
+.about-content{padding:23px}
+.booking-box{padding:20px}
 }
 </style>
 </head>
+
 <body>
 
-<!-- WHATSAPP BOOKING FORM -->
-<div class="booking-box">
-  <h2>Book Ambulance Now</h2>
+<header>
+<div class="navbar">
+<a href="#home" class="logo">
+<img src="ak life verse.png" alt="AK LIFE VERSE Logo">
+AK LIFE VERSE
+</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+<nav id="navMenu">
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Our Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#areas">Service Areas</a>
+<a href="#contact">Contact Us</a>
+<a href="#booking">Book Now</a>
+</nav>
+</div>
+</header>
 
-  <form id="bookingForm">
+<main>
 
-    <input type="text" id="customerName"
-      placeholder="Your Name" required>
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="tag">24/7 EMERGENCY SERVICE</div>
+<h1>Your Life Matters.<br><span>We Are Always With You.</span></h1>
+<p>AK LIFE VERSE provides reliable ambulance, patient transportation, dead body ambulance and funeral services. We are available 24 hours a day, 7 days a week.</p>
+<a href="#booking" class="btn">BOOK AMBULANCE NOW</a>
+</div>
+</section>
 
-    <input type="tel" id="customerPhone"
-      placeholder="Mobile Number" required>
+<!-- ABOUT -->
+<section id="about">
+<div class="section-title">
+<h2>About <span>AK LIFE VERSE</span></h2>
+<p>Care, Support and Service When You Need It Most</p>
+</div>
+<div class="about-content">
+<p>AK LIFE VERSE is dedicated to providing dependable ambulance and transportation assistance with care and respect.</p>
+<p>Our services include ICU ambulance, patient transport, dead body ambulance and funeral assistance. We aim to make arranging essential services simple and accessible.</p>
+<p>Contact us anytime for service information and booking assistance.</p>
+</div>
+</section>
 
-    <select id="serviceType" required>
-      <option value="">Select Service</option>
-      <option>Ambulance Service</option>
-      <option>Dead Body Ambulance</option>
-      <option>Funeral Service</option>
-    </select>
+<!-- SERVICES -->
+<section class="services" id="services">
+<div class="section-title">
+<h2>Our <span>Services</span></h2>
+<p>Reliable Assistance Available 24/7</p>
+</div>
+<div class="service-grid">
+<div class="card"><div class="card-icon">🚑</div><h3>ICU Ambulance</h3><p>Ambulance transportation for patients who need additional medical support during transit.</p><a href="#booking" class="service-link">BOOK ON WHATSAPP →</a></div>
+<div class="card"><div class="card-icon">🚑</div><h3>Patient Transport</h3><p>Transportation assistance for hospital visits, transfers and other patient journeys.</p><a href="#booking" class="service-link">BOOK ON WHATSAPP →</a></div>
+<div class="card"><div class="card-icon">🕊️</div><h3>Dead Body Ambulance</h3><p>Transportation assistance for deceased persons, handled with dignity and respect.</p><a href="#booking" class="service-link">BOOK ON WHATSAPP →</a></div>
+<div class="card"><div class="card-icon">🙏</div><h3>Funeral Services</h3><p>Support and assistance with funeral-related transportation arrangements.</p><a href="#booking" class="service-link">BOOK ON WHATSAPP →</a></div>
+<div class="card"><div class="card-icon">🏥</div><h3>Hospital Transfer</h3><p>Patient transfer assistance between hospitals and healthcare facilities.</p><a href="#booking" class="service-link">BOOK ON WHATSAPP →</a></div>
+<div class="card"><div class="card-icon">📞</div><h3>24/7 Assistance</h3><p>Contact our team for service enquiries and booking assistance at any time.</p><a href="#booking" class="service-link">CONTACT US →</a></div>
+</div>
+</section>
 
-    <input type="text" id="pickupLocation"
-      placeholder="Pickup Location" required>
+<!-- GALLERY -->
+<section id="gallery">
+<div class="section-title">
+<h2>Our <span>Gallery</span></h2>
+<p>Our Services and Support</p>
+</div>
+<div class="gallery-grid">
+<div class="gallery-item"><img src="ambulance.jpg" alt="Ambulance Service"><h3>Ambulance Service</h3></div>
+<div class="gallery-item"><img src="icu ambulance.jpg" alt="ICU Ambulance"><h3>ICU Ambulance</h3></div>
+<div class="gallery-item"><img src="patient transport.jpg" alt="Patient Transport"><h3>Patient Transport</h3></div>
+<div class="gallery-item"><img src="funeral service.jpg" alt="Funeral Service"><h3>Funeral Services</h3></div>
+</div>
+</section>
 
-    <input type="text" id="destination"
-      placeholder="Drop Location" required>
+<!-- AREAS -->
+<section class="areas" id="areas">
+<div class="section-title">
+<h2>Our Service <span>Areas</span></h2>
+<p>Contact us for availability in your location</p>
+</div>
+<div class="area-grid">
+<div class="area-box"><h3>Delhi NCR</h3><p>Delhi, Noida, Greater Noida, Ghaziabad, Gurugram and Faridabad.</p></div>
+<div class="area-box"><h3>North India</h3><p>Contact us to enquire about service availability in North India.</p></div>
+<div class="area-box"><h3>Across India</h3><p>Contact our team for long-distance transportation enquiries.</p></div>
+</div>
+</section>
 
-    <textarea id="bookingDetails"
-      placeholder="Additional Details"></textarea>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="section-title">
+<h2>Contact <span>Us</span></h2>
+<p>We Are Here To Help You</p>
+</div>
+<div class="contact-grid">
+<div class="contact-box">
+<h3>Get In Touch</h3>
+<p>📞 Phone: +91 8395892823</p>
+<p>💬 WhatsApp: +91 8395892823</p>
+<p>🕒 Availability: 24 Hours / 7 Days</p>
+<p>📍 Service: Across India (availability on enquiry)</p>
+</div>
+<div class="contact-box">
+<h3>Need Assistance?</h3>
+<p>For ambulance bookings, patient transport, funeral services or enquiries, contact us directly.</p>
+<a class="btn" href="tel:+918395892823">CALL NOW</a>
+<a class="btn" href="https://wa.me/918395892823" target="_blank" rel="noopener">WHATSAPP US</a>
+</div>
+</div>
+</section>
 
-    <button type="submit">BOOK NOW ON WHATSAPP</button>
-
-  </form>
+<!-- WHATSAPP BOOKING -->
+<section class="booking" id="booking">
+<div class="section-title">
+<h2>Book <span>Now</span></h2>
+<p>Fill in your details and continue on WhatsApp</p>
 </div>
 
-<style>
-.booking-box {
-  max-width: 550px;
-  margin: auto;
-  padding: 25px;
-  background: #142641;
-  border-radius: 18px;
-  color: white;
-}
+<div class="booking-box">
+<h2>Booking Request Form</h2>
+<form id="bookingForm">
+<input type="text" id="customerName" placeholder="Your Full Name" required>
+<input type="tel" id="customerPhone" placeholder="Your Mobile Number" pattern="[0-9]{10}" maxlength="10" required>
+<select id="serviceType" required>
+<option value="">Select Service</option>
+<option>ICU Ambulance</option>
+<option>Patient Transport</option>
+<option>Dead Body Ambulance</option>
+<option>Funeral Services</option>
+<option>Hospital Transfer</option>
+</select>
+<input type="text" id="pickupLocation" placeholder="Pickup Location" required>
+<input type="text" id="destination" placeholder="Drop Location" required>
+<textarea id="bookingDetails" placeholder="Additional Details (Optional)"></textarea>
+<button type="submit">BOOK NOW ON WHATSAPP</button>
+</form>
+</div>
+</section>
 
-.booking-box input,
-.booking-box select,
-.booking-box textarea {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 15px;
-  margin: 9px 0;
-  border-radius: 9px;
-  border: 1px solid #344966;
-  background: #0b192d;
-  color: white;
-  font-size: 15px;
-}
+</main>
 
-.booking-box button {
-  width: 100%;
-  padding: 16px;
-  margin-top: 12px;
-  border: none;
-  border-radius: 30px;
-  background: #08b9e8;
-  color: #061629;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-</style>
+<footer>
+<p>© <span>AK LIFE VERSE</span> | 24x7 Ambulance & Funeral Services</p>
+<p>Serving with Care, Respect and Responsibility.</p>
+</footer>
 
 <script>
-document.getElementById("bookingForm").addEventListener("submit", function(e) {
-  e.preventDefault();
+document.getElementById("menuBtn").addEventListener("click",function(){
+document.getElementById("navMenu").classList.toggle("active");
+});
 
-  const name = document.getElementById("customerName").value.trim();
-  const phone = document.getElementById("customerPhone").value.trim();
-  const service = document.getElementById("serviceType").value;
-  const pickup = document.getElementById("pickupLocation").value.trim();
-  const destination = document.getElementById("destination").value.trim();
-  const details = document.getElementById("bookingDetails").value.trim();
+document.querySelectorAll("#navMenu a").forEach(function(link){
+link.addEventListener("click",function(){
+document.getElementById("navMenu").classList.remove("active");
+});
+});
 
-  const message =
-`Hello AK LIFE VERSE! New Booking Request
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const name=document.getElementById("customerName").value.trim();
+const phone=document.getElementById("customerPhone").value.trim();
+const service=document.getElementById("serviceType").value;
+const pickup=document.getElementById("pickupLocation").value.trim();
+const destination=document.getElementById("destination").value.trim();
+const details=document.getElementById("bookingDetails").value.trim();
+
+const message=`Hello AK LIFE VERSE! New Booking Request
 
 Name: ${name}
 Mobile: ${phone}
@@ -446,10 +285,10 @@ Additional Details: ${details}
 
 Please contact me as soon as possible.`;
 
-  const whatsappURL =
-    "https://wa.me/918395892823?text=" +
-    encodeURIComponent(message);
-
-  window.open(whatsappURL, "_blank");
+const whatsappURL="https://wa.me/918395892823?text="+encodeURIComponent(message);
+window.open(whatsappURL,"_blank");
 });
 </script>
+
+</body>
+</html>
