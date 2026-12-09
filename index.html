@@ -726,6 +726,45 @@ const message=
 window.open("https://wa.me/"+whatsappNumber+"?text="+message,"_blank");
 });
 </script>
+  <!-- AK LIFE VERSE - Basic Screenshot Deterrent -->
+<style>
+  /* Text selection disable */
+  body {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* Image dragging disable */
+  img {
+    -webkit-user-drag: none;
+    user-select: none;
+  }
+</style>
+
+<script>
+  // Right click disable
+  document.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+  });
+
+  // Common copy shortcuts disable
+  document.addEventListener("keydown", function(e) {
+    if (
+      (e.ctrlKey && ["s", "u", "p", "c"].includes(e.key.toLowerCase())) ||
+      e.key === "PrintScreen"
+    ) {
+      e.preventDefault();
+    }
+  });
+
+  // Image dragging disable
+  document.addEventListener("dragstart", function(e) {
+    if (e.target.tagName === "IMG") {
+      e.preventDefault();
+    }
+  });
+</script>
+
 
 </body>
 </html>
